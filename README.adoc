@@ -66,6 +66,9 @@ Don't see your name? Our apologies! Let us know and we'll add you in.
 * https://github.com/borkdude[@borkdude]
 
 == License
+
+Copyright © 2011-2026 M. Lee Hinman (clj-http), © 2012-2026 Kevin Downey (clj-http-lite), additional contributions © 2018-2026 Martin Klepsch, Michiel Borkent, and Lee Read.
+
 We respect the original license at the time of forking from clj-http:
 
 Released under the MIT License: http://www.opensource.org/licenses/mit-license.php
