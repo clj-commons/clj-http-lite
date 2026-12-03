@@ -12,7 +12,7 @@
   :1.12 {:override-deps {org.clojure/clojure {:mvn/version "1.12.8"}}}
   :build
   {:extra-paths ["build"]
-   :deps {io.github.clojure/tools.build {:mvn/version "0.10.12"}
+   :deps {io.github.clojure/tools.build {:mvn/version "0.10.14"}
           slipset/deps-deploy {:mvn/version "0.2.5"}}
    :ns-default build}
   :http-server ;; used for to support integration tests
