@@ -45,7 +45,7 @@
 (def ^:private trust-all-hostname-verifier
   (delay
     (proxy [HostnameVerifier] []
-      (verify [^String hostname ^SSLSession session] true))))
+      (verify [^String _hostname ^SSLSession _session] true))))
 
 (def ^:private trust-all-ssl-socket-factory
   (delay

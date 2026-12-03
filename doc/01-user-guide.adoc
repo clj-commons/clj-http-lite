@@ -37,6 +37,8 @@ We can discuss.
 
 === Interesting Alternatives
 
+TIP: If your app/lib only needs to run on JDK version 11 or above, you should be looking at an alternative library
+
 Maybe clj-http-lite is not your cup of tea? Some alternatives to explore:
 
 Clojure based:
