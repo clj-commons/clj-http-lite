@@ -1,6 +1,7 @@
 {:paths ["script" "build"]
  :deps {lread/status-line {:git/url "https://github.com/lread/status-line.git"
                            :sha "eace48e2e0fcc65a3986d696fb0b910fa5790a1c"}
+        com.github.liquidz/antq {:git/sha "b9ba070f60ab126279f35dd88e05d64bfa458f2c"}
         version-clj/version-clj {:mvn/version "2.0.3"}}
  :tasks {;; setup
          :requires ([babashka.fs :as fs]
@@ -36,8 +37,9 @@
          {:doc "[--rebuild] Lint source code"
           :task lint/-main}
          outdated
-         {:doc "Report on outdated dependencies"
-          :task (clojure {:continue true} "-M:outdated")}
+         {:requires ([antq.core :as antq])
+          :doc "report on outdated dependencies"
+          :task (antq/-main)}
          pubcheck
          {:doc "run only publish checks (without publishing)"
           :task publish/pubcheck}
