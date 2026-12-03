@@ -18,7 +18,7 @@
   :http-server ;; used for to support integration tests
   {:extra-paths ["test" "test-resources"]
    :override-deps {org.clojure/clojure {:mvn/version "1.12.3"}}
-   :extra-deps {babashka/fs {:mvn/version "0.5.30"}
+   :extra-deps {babashka/fs {:mvn/version "0.5.34"}
                 ;; stick JDK8 compatible version
                 ring/ring-jetty-adapter ^{:antq/exclude ["1.11.x" "1.12.x" "1.13.x" "1.14.x" "1.15.x"]}
                                         {:mvn/version "1.10.0"} 
